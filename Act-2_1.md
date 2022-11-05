@@ -26,7 +26,7 @@ Finalmente, con dos ciclos for se hizo un recorrido a lo largo del alto de la im
  
 El procedimiento para invertir verticalmente fue similar; sin embargo, al momento de almacenar la imagen original en un arreglo, se empezó por la última posición de este.
 
-Los resultados fueron favorables y estos se pueden ver en la sección de código
+Los resultados fueron favorables y estos se pueden ver en la sección de código, ya que en esta sección no se pueden incluir archivos .bmp
 
 
 
@@ -42,18 +42,6 @@ Los resultados fueron favorables y estos se pueden ver en la sección de código
 
 
 
-
-Resultados
-A continuación, se presentan los resultados obtenidos con una imagen pequeña y una grande
- 
-Imagen original pequeña
- 
-Imagen invertida horizontalmente
- 
- 
-Imagen invertida verticalmente
- 
-Imagen original grande
  
 
 
