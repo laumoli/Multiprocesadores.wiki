@@ -48,9 +48,24 @@ Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan e
 | Actividad 2.1| 0.320356 s          | 1.67 s      |
 | Actividad 2.2| 3.546720 s          | 5.488 s      |
 
-De igual manera, se compararon los resultados de las actividades 1.4 y 1.5 con el compañero __________________ y estos fueron los tiempos obtenidos por cada quien.
+De igual manera, se compararon los resultados de las actividades 1.4 y 1.5 con el compañero Manuel Amadeo Villarreal González y estos fueron los tiempos obtenidos por cada quien.
 
 | # Actividad  | Virtual Machine (Mío)    | Laptop Lenovo (Mío) |Virtual Machine   ()  | Laptop Lenovo () |
 |    :----:    |     :----:          |     :----:    | :----:     |  :----:   |
 | Actividad 1.3| 0.000859 s          | 0.006 s       |            |            |
 | Actividad 1.4| 0.003697 s          | 0.007 s      |              |              |
+
+## Resultados por actividad
+
+En esta sección se presentan los resultados de cada actividad, así como las imágenes obtenidas en las últimas dos.
+
+![Captura de pantalla_20221121_093751](https://user-images.githubusercontent.com/84928665/203373263-11117e87-b6d0-4d44-8139-b021eafb87a3.png)
+
+
+![f7](https://user-images.githubusercontent.com/84928665/203373348-0267fec8-86dd-4c3e-aec2-acdefeec3f6c.jpg)
+
+![lena_color](https://user-images.githubusercontent.com/84928665/203373473-a8d9d0e9-36c4-4488-a60b-271a8a708181.jpg)
+
+![blur_rotation_gif](https://user-images.githubusercontent.com/84928665/203373996-dda6fdf4-b9bc-4ce0-9020-eea01d99cd2e.gif)
+
+![lena_mirror](https://user-images.githubusercontent.com/84928665/203373551-4adc1f08-ed80-4dd9-a728-caf0c69bd648.jpg)
