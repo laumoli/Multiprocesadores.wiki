@@ -30,7 +30,7 @@ En el siguiente paso, se ejecutaron todos los códigos y se obtuvieron los tiemp
 
 ## Resultados
 
-A continuación, se muestra la comparación de resultados entre la máquina virtual y mi equipo de cómputo, el cual tiene las siguientes características:
+A continuación, se muestra la comparación de resultados entre la máquina virtual y mi equipo de cómputo (Laptop Lenovo), el cual tiene las siguientes características:
 
 * AMD Ryzen 7 5700U with Radeon Graphics 1.80 GHz
 * RAM: 12 GB
@@ -38,3 +38,9 @@ A continuación, se muestra la comparación de resultados entre la máquina virt
 
 ![laptop](https://user-images.githubusercontent.com/84928665/203229529-d62c59a9-6b31-4d2e-9fb2-a7c0f7a476b4.jpg)
 
+Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan en la siguiente tabla:
+
+| # Actividad  | Virtual Machine | Laptop Lenovo |
+| :---         |     :----:      |          ---: |
+| git status   | git status      | git status    |
+| git diff     | git diff        | git diff      |
