@@ -44,6 +44,6 @@ Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan e
 |    :----:    |     :----:          |     :----:    |
 | Actividad 1.3| 0.000859 s          | git status    |
 | Actividad 1.4| 0.003697 s          | git diff      |
-| Actividad 1.5| 0.017502/ 0.004457 s| git diff      |
+| Actividad 1.5| 0.017502 / 0.004457 s| git diff      |
 | Actividad 2.1| 0.320356 s          | git diff      |
 | Actividad 2.2| 3.546720 s          | git diff      |
