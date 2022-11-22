@@ -41,6 +41,6 @@ A continuación, se muestra la comparación de resultados entre la máquina virt
 Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan en la siguiente tabla:
 
 | # Actividad  | Virtual Machine | Laptop Lenovo |
-| :---         |     :----:      |          ---: |
+|    :----:    |     :----:      |     :----:    |
 | git status   | git status      | git status    |
 | git diff     | git diff        | git diff      |
