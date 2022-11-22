@@ -6,7 +6,7 @@ Usar algun servicio de cómputo en la nube que permita usar como sistema operati
 
 Desarrolle un reporte en github con cada paso en la configuración del servicio solicitado, así como en la ejecución y descarga de archivos de los programas empleados.
 
-## # Desarrollo
+## Desarrollo
 
 Para poder realizar esta actividad primero fue necesario crear una computadora en la nube, esto se hizo mediante Google Cloud siguiendo las instrucciones que se encuentran en las diapositivas en Canvas.
 
