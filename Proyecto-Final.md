@@ -87,7 +87,15 @@ Para esta actividad se desarrollaron los siguientes programas:
 
 ### Actividad 2.1
 
-Para esta actividad, se aplicó un efecto de mirroring e inverting a dos imágenes de diferente tamaño, asi como la conversión de color a escala de grises.
+Para esta actividad, se aplicó un efecto de mirroring e inverting a dos imágenes de diferente tamaño, asi como la conversión de color a escala de grises. El primer paso fue determinar la imagen de entrada y la de salida. Para esta actividad, se utilizó una imagen pequeña y una grande. Posteriormente, se copió el header de la imagen original en la nueva imagen. Esto se hizo mediante un ciclo for y un arreglo.
+
+A continuación, se determinó el ancho y alto de la imagen de entrada y se obtuvo un valor n. El valor n equivale a la multiplicación de ancho x alto.
+
+Mediante un nuevo ciclo for se obtuvo los datos de cada píxel de la imagen original y se almacenaron en un arreglo. Estos valores se multiplicaron por constantes para poder tener una imagen en escala de grises.
+
+Finalmente, con dos ciclos for se hizo un recorrido a lo largo del alto de la imagen y empezando desde el ancho de esta para copiar sus valores en la nueva imagen de salida. De esta manera, la imagen queda invertida horizontalmente.
+
+El procedimiento para invertir verticalmente fue similar; sin embargo, al momento de almacenar la imagen original en un arreglo, se empezó por la última posición de este. Los resultados fueron favorables y estos se pueden ver en la sección de código, ya que en esta sección no se pueden incluir archivos .bmp
 
 ![f7](https://user-images.githubusercontent.com/84928665/203373348-0267fec8-86dd-4c3e-aec2-acdefeec3f6c.jpg)
 
@@ -97,7 +105,20 @@ Para esta actividad, se aplicó un efecto de mirroring e inverting a dos imágen
 
 ![lena_mirror](https://user-images.githubusercontent.com/84928665/203373551-4adc1f08-ed80-4dd9-a728-caf0c69bd648.jpg)
 
+![sodapdf-converted (1)](https://user-images.githubusercontent.com/84928665/203380291-0c103fe3-4a40-45f6-99ac-bbd004e90822.jpg)
+
+
 ### Actividad 2.2
+
+Para esta actividad se realizaron diferentes funciones: kernel3(), kernel9(), kernel15(), kernel23(), kernel29() y kernel35(). En cada una de estas se aplicó un diferente nivel de blurring, dependiendo del kernel que se aplicó en cada caso. Siendo el kernel de 35 el que logró un mayor efecto.
+
+El primer paso para cada función fue determinar la imagen de entrada y la de salida. Para los resultados presentados en esta actividad se utilizó una imagen de tamaño mediano. Posteriormente, se copió el header de la imagen original en la nueva imagen. Esto se hizo mediante un ciclo for y un arreglo. A continuación, se determinó el ancho y alto de la imagen de entrada y se obtuvo un valor n. El valor n equivale a la multiplicación de ancho x alto. Mediante un nuevo ciclo for se obtuvo los datos de cada píxel de la imagen original y se almacenaron en un arreglo. Estos valores se multiplicaron por constantes para poder tener una imagen en escala de grises. Posteriormente, se creó el kernel a utilizar en cada caso. Cada espacio de este se llenó con el equivalente a 1/(nxn) donde n es el tamaño del kernel. Con estos kernel, se hizo un recorrido a lo largo de la imagen y se multiplicó el valor almacenado en el arreglo de entrada por el promedio obtenido con el kernel. Finalmente, con dos ciclos for se hizo un recorrido a lo largo del alto de la imagen y del ancho de esta para modificar sus valores en la nueva imagen de salida y poder rotarla 90º y 180ª, creando dos nuevas imágenes con estos ciclos. De esta manera, la imagen queda borrosa en la salida y con dos tipos de rotaciones. Cabe destacar que todas estas funciones se realizaron en paralelo gracias a las directivas:
+
+#pragma omp parallel #pragma omp sections
+
+Esto permitió correr el programa una sola vez y generar todas las imágenes.
+
+Finalmente se creó un gif con todas las imágenes obtenidas y en este se puede observar como, poco a poco, el efecto blurring es mayor.
 
 Para esta actividad, se aplicó un efecto de blur a una imagen y se aplicó rotación a 90º y 180º. Posteriormente, con varias imágenes se creó un gif y quedó de la siguiente manera:
 
