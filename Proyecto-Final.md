@@ -42,5 +42,8 @@ Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan e
 
 | # Actividad  | Virtual Machine | Laptop Lenovo |
 |    :----:    |     :----:      |     :----:    |
-| git status   | git status      | git status    |
-| git diff     | git diff        | git diff      |
+| Actividad 1.3| git status      | git status    |
+| Actividad 1.4| git diff        | git diff      |
+| Actividad 1.5| git diff        | git diff      |
+| Actividad 2.1| git diff        | git diff      |
+| Actividad 2.2| git diff        | git diff      |
