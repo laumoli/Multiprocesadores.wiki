@@ -18,5 +18,12 @@ Posteriormente, se instaló gcc mediante la siguiente línea:
 
 `sudo apt-get install gcc`
 
+A continuación, se abrió una terminal con SSH y se enviaron los archivos mediante la siguiente opción:
 
+![Captura de pantalla_20221121_105355](https://user-images.githubusercontent.com/84928665/203225272-4dfc2f25-9a55-4b77-8585-a1ae7b2ca1ba.png)
 
+En el siguiente paso, se ejecutaron todos los códigos y se obtuvieron los tiempos que tomó cada aplicación en correr. Los cuales fueron los siguientes:
+
+![Captura de pantalla_20221121_092232](https://user-images.githubusercontent.com/84928665/203225688-c134a8b5-d1a2-474b-bad4-bb7432bf51ff.png)
+
+![Captura de pantalla_20221121_093751](https://user-images.githubusercontent.com/84928665/203225903-d00f658f-7573-4d3f-852c-53036b193116.png)
