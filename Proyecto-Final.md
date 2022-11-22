@@ -59,15 +59,29 @@ De igual manera, se compararon los resultados de las actividades 1.4 y 1.5 con e
 
 En esta sección se presentan los resultados de cada actividad, así como las imágenes obtenidas en las últimas dos.
 
-![Captura de pantalla_20221121_093751](https://user-images.githubusercontent.com/84928665/203373263-11117e87-b6d0-4d44-8139-b021eafb87a3.png)
+### Actividad 1.3
 
+![Captura de pantalla_20221122_110036](https://user-images.githubusercontent.com/84928665/203376379-cd293265-0118-4d7a-a334-006ad017ce9e.png)
+![Captura de pantalla_20221122_110048](https://user-images.githubusercontent.com/84928665/203376399-490b4971-3594-4c94-9dea-f7cc88d47d04.png)
 
+### Actividad 1.4
+![Captura de pantalla_20221122_110128](https://user-images.githubusercontent.com/84928665/203376419-63783040-cdc3-4cc0-9b96-bdfa366ac371.png)
+
+### Actividad 1.5
+
+![Captura de pantalla_20221122_110210](https://user-images.githubusercontent.com/84928665/203376444-59486aeb-f687-4b65-9ccb-86ec466e7638.png)
+
+### Actividad 2.1
 ![f7](https://user-images.githubusercontent.com/84928665/203373348-0267fec8-86dd-4c3e-aec2-acdefeec3f6c.jpg)
 
 ![sodapdf-converted (1)](https://user-images.githubusercontent.com/84928665/203374894-efdf1f94-cf34-4bfd-bad5-95394ca2246c.jpg)
 
 ![lena_color](https://user-images.githubusercontent.com/84928665/203373473-a8d9d0e9-36c4-4488-a60b-271a8a708181.jpg)
 
+![lena_mirror](https://user-images.githubusercontent.com/84928665/203373551-4adc1f08-ed80-4dd9-a728-caf0c69bd648.jpg)
+
+### Actividad 2.2
+
 ![blur_rotation_gif](https://user-images.githubusercontent.com/84928665/203373996-dda6fdf4-b9bc-4ce0-9020-eea01d99cd2e.gif)
 
-![lena_mirror](https://user-images.githubusercontent.com/84928665/203373551-4adc1f08-ed80-4dd9-a728-caf0c69bd648.jpg)
+
