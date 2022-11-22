@@ -27,3 +27,14 @@ En el siguiente paso, se ejecutaron todos los códigos y se obtuvieron los tiemp
 ![Captura de pantalla_20221121_092232](https://user-images.githubusercontent.com/84928665/203225688-c134a8b5-d1a2-474b-bad4-bb7432bf51ff.png)
 
 ![Captura de pantalla_20221121_093751](https://user-images.githubusercontent.com/84928665/203225903-d00f658f-7573-4d3f-852c-53036b193116.png)
+
+## Resultados
+
+A continuación, se muestra la comparación de resultados entre la máquina virtual y mi equipo de cómputo, el cual tiene las siguientes características:
+
+* AMD Ryzen 7 5700U with Radeon Graphics 1.80 GHz
+* RAM: 12 GB
+* Sistema Operativo: Windows 11 Home
+
+![laptop](https://user-images.githubusercontent.com/84928665/203229529-d62c59a9-6b31-4d2e-9fb2-a7c0f7a476b4.jpg)
+
