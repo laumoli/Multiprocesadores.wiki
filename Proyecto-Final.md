@@ -124,4 +124,6 @@ Para esta actividad, se aplicó un efecto de blur a una imagen y se aplicó rota
 
 ![blur_rotation_gif](https://user-images.githubusercontent.com/84928665/203373996-dda6fdf4-b9bc-4ce0-9020-eea01d99cd2e.gif)
 
+## Conclusión
 
+Después de ejecutar todas los códigos aquí presentados en la máquina virtual, pude darme cuenta que la velocidad de ejecución fue más rápida en la máquina virtual que en mi equipo físico. Esto puede deberse a las características de la máquina virtual que facilitaron desarrollarlos en menor tiempo.
