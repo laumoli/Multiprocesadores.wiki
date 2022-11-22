@@ -47,3 +47,10 @@ Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan e
 | Actividad 1.5| 0.017502 / 0.004457 s| 0.03 / 0.008 s      |
 | Actividad 2.1| 0.320356 s          | 1.67 s      |
 | Actividad 2.2| 3.546720 s          | 5.488 s      |
+
+De igual manera, se compararon los resultados de las actividades 1.4 y 1.5 con el compañero __________________ y estos fueron los tiempos obtenidos por cada quien.
+
+| # Actividad  | Virtual Machine (Mío)    | Laptop Lenovo (Mío) |Virtual Machine   ()  | Laptop Lenovo () |
+|    :----:    |     :----:          |     :----:    | :----:     |  :----:   |
+| Actividad 1.3| 0.000859 s          | 0.006 s       |            |            |
+| Actividad 1.4| 0.003697 s          | 0.007 s      |              |              |
