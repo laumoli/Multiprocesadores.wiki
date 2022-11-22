@@ -50,7 +50,7 @@ Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan e
 
 De igual manera, se compararon los resultados de las actividades 1.4 y 1.5 con el compañero Manuel Amadeo Villarreal González y estos fueron los tiempos obtenidos por cada quien.
 
-| # Actividad  | Virtual Machine (Mío)    | Laptop Lenovo (Mío) |Virtual Machine   ()  | Laptop Lenovo () |
+| # Actividad  | Virtual Machine (Mío)    | Laptop Lenovo (Mío) |Virtual Machine   (Amadeo)  | Laptop Lenovo (Amadeo) |
 |    :----:                |     :----:          |     :----:    | :----:     |  :----:   |
 | Actividad 1.4 (6 threads)| 0.000859 s          | 0.006 s       |    26.46 s        |     19.84 s       |
 | Actividad 1.5 (1,000,000 pasos)| 0.003697 s          | 0.007 s      |0.540605 s              | 0.50992             |
@@ -61,17 +61,34 @@ En esta sección se presentan los resultados de cada actividad, así como las im
 
 ### Actividad 1.3
 
+Para esta actividad se ejecutó el código con 3,6,9,12,15 y 18 threads y se realizaron gráficas mostrando la manera en que se ejecutó la aplicación para cada cantidad de threads.
+
 ![Captura de pantalla_20221122_110036](https://user-images.githubusercontent.com/84928665/203376379-cd293265-0118-4d7a-a334-006ad017ce9e.png)
 ![Captura de pantalla_20221122_110048](https://user-images.githubusercontent.com/84928665/203376399-490b4971-3594-4c94-9dea-f7cc88d47d04.png)
 
 ### Actividad 1.4
+
+Para el desarrollo de esta actividad se ejecutó un programa que permite calcular el área bajo la curva de una función en específico, desde x = 0 a x = 1, dividido en 100,000,000,000 pasos. De igual manera, se realizaron varias ejecuciones utilizando un número diferente de threads en cada caso con el objetivo de determinar la cantidad de threads óptima para esta aplicación. Una vez obtenidos los resultados, se realizó una gráfica para representar visualmente el desempeño del programa.
+
 ![Captura de pantalla_20221122_110128](https://user-images.githubusercontent.com/84928665/203376419-63783040-cdc3-4cc0-9b96-bdfa366ac371.png)
 
 ### Actividad 1.5
 
+Para esta actividad se desarrollaron los siguientes programas:
+
+1) Velocidad de lecto-escritura de la memoria RAM de su equipo mediante threads en comparación con la caché
+![Captura de pantalla_20221122_111552](https://user-images.githubusercontent.com/84928665/203379135-39b3a2f4-5fcf-45d2-b21a-2dc75d1f729b.png)
+
+2) Velocidad de lecto-escritura del disco duro de su equipo mediante threads en comparación con la caché
+![Captura de pantalla_20221122_111601](https://user-images.githubusercontent.com/84928665/203379153-b142aa73-e857-438f-8965-f914ba8aca61.png)
+
+3) La operación matemática (exponencial, potencia, trigonométrica, etc.) más lenta en comparación con la suma
 ![Captura de pantalla_20221122_110210](https://user-images.githubusercontent.com/84928665/203376444-59486aeb-f687-4b65-9ccb-86ec466e7638.png)
 
 ### Actividad 2.1
+
+Para esta actividad, se aplicó un efecto de mirroring e inverting a dos imágenes de diferente tamaño, asi como la conversión de color a escala de grises.
+
 ![f7](https://user-images.githubusercontent.com/84928665/203373348-0267fec8-86dd-4c3e-aec2-acdefeec3f6c.jpg)
 
 ![sodapdf-converted (1)](https://user-images.githubusercontent.com/84928665/203374894-efdf1f94-cf34-4bfd-bad5-95394ca2246c.jpg)
@@ -81,6 +98,8 @@ En esta sección se presentan los resultados de cada actividad, así como las im
 ![lena_mirror](https://user-images.githubusercontent.com/84928665/203373551-4adc1f08-ed80-4dd9-a728-caf0c69bd648.jpg)
 
 ### Actividad 2.2
+
+Para esta actividad, se aplicó un efecto de blur a una imagen y se aplicó rotación a 90º y 180º. Posteriormente, con varias imágenes se creó un gif y quedó de la siguiente manera:
 
 ![blur_rotation_gif](https://user-images.githubusercontent.com/84928665/203373996-dda6fdf4-b9bc-4ce0-9020-eea01d99cd2e.gif)
 
