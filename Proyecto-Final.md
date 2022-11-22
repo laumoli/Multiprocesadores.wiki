@@ -64,6 +64,8 @@ En esta sección se presentan los resultados de cada actividad, así como las im
 
 ![f7](https://user-images.githubusercontent.com/84928665/203373348-0267fec8-86dd-4c3e-aec2-acdefeec3f6c.jpg)
 
+![sodapdf-converted (1)](https://user-images.githubusercontent.com/84928665/203374894-efdf1f94-cf34-4bfd-bad5-95394ca2246c.jpg)
+
 ![lena_color](https://user-images.githubusercontent.com/84928665/203373473-a8d9d0e9-36c4-4488-a60b-271a8a708181.jpg)
 
 ![blur_rotation_gif](https://user-images.githubusercontent.com/84928665/203373996-dda6fdf4-b9bc-4ce0-9020-eea01d99cd2e.gif)
