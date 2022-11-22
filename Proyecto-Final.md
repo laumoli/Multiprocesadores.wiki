@@ -51,9 +51,9 @@ Los tiempos obtenidos por la máquina virtual y el equipo físico se presentan e
 De igual manera, se compararon los resultados de las actividades 1.4 y 1.5 con el compañero Manuel Amadeo Villarreal González y estos fueron los tiempos obtenidos por cada quien.
 
 | # Actividad  | Virtual Machine (Mío)    | Laptop Lenovo (Mío) |Virtual Machine   ()  | Laptop Lenovo () |
-|    :----:    |     :----:          |     :----:    | :----:     |  :----:   |
-| Actividad 1.3| 0.000859 s          | 0.006 s       |            |            |
-| Actividad 1.4| 0.003697 s          | 0.007 s      |              |              |
+|    :----:                |     :----:          |     :----:    | :----:     |  :----:   |
+| Actividad 1.4 (6 threads)| 0.000859 s          | 0.006 s       |    26.46 s        |     19.84 s       |
+| Actividad 1.5 (1,000,000 pasos)| 0.003697 s          | 0.007 s      |0.540605 s              | 0.50992             |
 
 ## Resultados por actividad
 
